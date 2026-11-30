@@ -1,0 +1,10 @@
+:root {
+     --color-dark: #293938;
+    --color-accent: #800000;
+    --color-accent-2: #4a817b;
+    --color-light: #ffffff;
+    --color-highlight: #e9b44c;
+
+    /* Extra shade used only in gradients */
+    --color-accent-deep: #560000;
+}
