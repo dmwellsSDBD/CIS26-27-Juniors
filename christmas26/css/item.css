@@ -1,0 +1,75 @@
+:root {
+    /* --dark: #293938;
+        NEED 5 Colors */
+}
+
+/* BOX MODEL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* -----------------------------------------------
+    BASE TEXT PROPERTIES
+
+    body styles - fonts, font size, color, background
+    h1, h2, h3 
+    a 
+    a:hover
+
+------------------------------------------------ */
+
+/* -----------------------------------------------
+    Flexbox - Navigation
+    Use flexbox layout rules
+    Put logo on one side
+    Links on the other side
+    Get rid of UL bullets
+    a:hover
+    turn Santa link into a button
+    position: sticky; top: 0; z-index: 10;
+------------------------------------------------ */
+
+/* ------------------------------------------------
+    HERO Image
+    cover from one side to the other
+    Use the same Hero on all pages
+    Add a gradient overlay so that text is easier to read
+------------------------------------------------ */
+
+/* ------------------------------------------------
+    CSS Grid - Card layout
+    Id of wishlist
+    A 3x3 grid
+    Each cell will hold a Card
+    Add a Card hover effect with animation
+------------------------------------------------ */
+
+/* ------------------------------------------------
+    FLEXBOS - Graphics Strip
+    A visual strip with some of the Christmas graphics
+------------------------------------------------ */
+
+/* ------------------------------------------------
+    ITEM TEMPLATE PAGE
+    Two-column grid: photo on one side,
+    details about the item on the other.
+------------------------------------------------ */
+
+/* ------------------------------------------------
+    Flexbox + Grid - Footer
+    .site-footer
+    .footer-columns will hold grid
+    .footer-links
+    .copyright
+------------------------------------------------ */
+
+/* ------------------------------------------------
+    Media Queries - Phones, tablets, and desktops
+------------------------------------------------ */
