@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transparent Gradients</title>
+    <style>
+        body {
+            margin:0;
+            font-family: system-ui, sans-serif;
+            background: #ea1f4f;
+        }
+
+        .site-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 10;
+            display: flex;
+            gap: 1.5rem;
+            padding: 1.25rem 2rem 3rem;
+            background: linear-gradient(
+                to bottom,
+                rgb(15 23 42 / 0.95) 0%,
+                rgb(15 23 42 / 0.6) 50%,
+                rgb(15 23 42 / 0) 100%
+            );
+        }
+
+        .site-nav a {
+            color: white;
+            text-decoration: none;
+        }
+        .hero {
+            height: 80vh;
+            background: url(img/header.jpg) center / cover no-repeat;
+            mask-image: linear-gradient(to bottom, black 60%, transparent 100%)
+        }
+       
+        .content {
+            padding: 10rem;
+        }
+
+        .image-band {
+            height: 70vh;
+            position: relative;
+            z-index: 1;
+            margin-block: -15vh;
+            background: url(img/photos/streetlight.jpg) center / cover no-repeat;
+            -webkit-mask-image: linear-gradient(
+                to bottom,
+                transparent 0%;
+                black 25%,
+                black 75%,
+                transparent 100%
+            );
+            mask-image: linear-gradient(
+                to bottom,
+                transparent 0%,
+                black 25%,
+                black 75%,
+                transparent 100%
+            );
+        }
+
+        .content.dark {
+            background: rgb(30 41 59);
+            color: #f4f1ea;
+        }
+
+    </style>
+</head>
+<body>
+    <nav class="site-nav">
+        <a href="#">Home</a>
+        <a href="#">Projects</a>
+        <a href="#">Contact</a>
+    </nav>
+    <header class="hero">
+        <h1>Welcome</h1>
+    </header>
+    <section class="content">
+        <h2>About</h2>
+        <p>This is my regular page content.</p>
+    </section>
+    <div class="image-band"></div>
+    <section class="content dark">
+        <h2>Projects</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa suscipit ratione tenetur accusantium ipsum sed rem ipsam! Corporis fugiat molestiae, iure suscipit laborum labore, nobis neque, minima ipsum minus similique.</p>
+    </section>
+</body>
+</html>
